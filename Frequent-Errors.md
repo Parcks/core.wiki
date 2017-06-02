@@ -1,6 +1,6 @@
 At this page you can find common errors raised by Parcks. Is your error not listed? Then feel free to open an issue.
 ## PackageInstallationFailureError
-[[images/PackageInstallationFailure.png|PackageInstallationFailure]]
+[[images/PackageInstallationFailureError.png|PackageInstallationFailure]]
 ### Possible causes
 * The current user is not in the sudoers file. This is visible in at the first line after the prompt for the sudo password.
 

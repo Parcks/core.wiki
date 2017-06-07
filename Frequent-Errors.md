@@ -23,7 +23,9 @@ Every parcks installation file requires the `*.parcks` extension. When this requ
 Although the error message is a bit misleading, this has nothing to do with an unexisting file.
 Note that the last line of the stack trace points to `subprocess`.
 This error most of the times means that you don't have `sudo` installed. You can verify this by typing `sudo pwd`, when `sudo` is not installed you will see the following output:
+
 [[images/sudo.JPG | sudo]]
+
 You can solve this error by installing `sudo`. (Debian-based: `su - ; apt install -y sudo`).
 
 

@@ -195,3 +195,5 @@ If you set the `root`-field to true, the file will be created as root.
   "contents":"Appended line"
 }
 ```
+The functionality and fields of a `File append` post-installation script are similar to the `File create`.
+The only difference is that it will append to a file instead of creating one.
